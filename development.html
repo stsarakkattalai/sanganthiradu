@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>வளர்ச்சி | சங்கன்திரடு ஊராட்சி</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Tamil:wght@600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#122A2C; --paper:#F6F3EA; --card:#FFFFFF;
+  --teal:#0F5257; --teal-dk:#0A3A3D; --ochre:#C68A2E; --moss:#4C7A52;
+  --line:rgba(18,42,44,0.13);
+  color-scheme: light;
+}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Noto Sans Tamil',sans-serif;line-height:1.6;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);}
+h1,h2,h3{font-family:'Noto Serif Tamil',serif;font-weight:700;margin:0 0 .4em;}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px;}
+a{color:var(--teal);}
+<style>
+:root{
+  --ink:#122A2C; --paper:#F6F3EA; --card:#FFFFFF;
+  --teal:#0F5257; --teal-dk:#0A3A3D; --ochre:#C68A2E; --moss:#4C7A52;
+  --line:rgba(18,42,44,0.13);
+  color-scheme: light;
+}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Noto Sans Tamil',sans-serif;line-height:1.6;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);}
+h1,h2,h3{font-family:'Noto Serif Tamil',serif;font-weight:700;margin:0 0 .4em;}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px;}
+a{color:var(--teal);}
+
+header.top{background:var(--teal-dk);color:#fff;padding:14px 20px;position:sticky;top:0;z-index:10;
+  padding-top:calc(14px + env(safe-area-inset-top,0px));}
+.top-row{display:flex;justify-content:space-between;align-items:center;max-width:640px;margin:0 auto;}
+.gp-code{font-size:11px;background:rgba(255,255,255,0.15);padding:4px 9px;border-radius:100px;}
+.crumb{font-size:11.5px;opacity:.85;margin-top:2px;}
+
+.hero{padding:34px 20px 26px;text-align:center;background:linear-gradient(180deg,#0F5257 0%,#123A3D 100%);color:#fff;}
+.hero h1{font-size:26px;margin-bottom:2px;}
+.hero .en{font-size:13.5px;opacity:.85;font-weight:500;margin-bottom:18px;}
+.stat-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;}
+.stat-pill{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);border-radius:12px;padding:10px 14px;min-width:78px;}
+.stat-pill b{display:block;font-family:'Noto Serif Tamil',serif;font-size:18px;}
+.stat-pill span{font-size:10.5px;opacity:.85;}
+
+section{padding:28px 20px;}
+.kicker{font-size:11.5px;color:var(--moss);font-weight:700;letter-spacing:.03em;margin-bottom:4px;text-transform:uppercase;}
+section p.sub{font-size:13.5px;color:#3d4c47;margin:0 0 14px;}
+
+/* PAI score */
+.pai-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;}
+.pai-score{display:flex;align-items:center;gap:16px;margin-bottom:14px;}
+.pai-circle{width:72px;height:72px;border-radius:50%;background:conic-gradient(var(--ochre) 0% 65.19%, #EDE7D6 65.19% 100%);
+  display:flex;align-items:center;justify-content:center;flex:none;}
+.pai-circle .inner{width:56px;height:56px;border-radius:50%;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;}
+.pai-circle .inner b{font-size:16px;font-family:'Noto Serif Tamil',serif;}
+.pai-circle .inner span{font-size:9px;color:var(--moss);font-weight:700;}
+.pai-compare{font-size:12.8px;color:#3d4c47;}
+.pai-compare div{margin-bottom:3px;}
+.pai-compare b{color:var(--ink);}
+
+.theme-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px;}
+.theme-tile{background:#F6F3EA;border:1px solid var(--line);border-radius:10px;padding:9px 8px;text-align:center;}
+.theme-tile .sc{font-family:'Noto Serif Tamil',serif;font-size:15px;}
+.theme-tile .grade{font-size:9px;font-weight:700;padding:1px 6px;border-radius:100px;display:inline-block;margin-top:2px;}
+.grade-A{background:#E3EFDF;color:#3A6B3E;}
+.grade-B{background:#FBF0DA;color:#96690F;}
+.grade-C{background:#FBE3DE;color:#B5432E;}
+.theme-tile .name{font-size:9.5px;color:#5a655e;margin-top:3px;line-height:1.3;}
+
+/* facility grid */
+.fac-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.fac-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px;}
+.fac-card h4{font-size:12.5px;margin:0 0 8px;color:var(--teal-dk);}
+.fac-card ul{list-style:none;margin:0;padding:0;font-size:12.5px;}
+.fac-card li{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px dashed var(--line);}
+.fac-card li:last-child{border-bottom:none;}
+.fac-card li b{color:var(--ink);}
+
+/* works */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+.work-tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center;}
+.work-tile b{display:block;font-family:'Noto Serif Tamil',serif;font-size:18px;color:var(--teal);}
+.work-tile span{font-size:9.5px;color:#5a655e;line-height:1.3;}
+
+/* funds */
+.fund-row{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.fund-year{width:44px;flex:none;font-family:'Noto Serif Tamil',serif;font-weight:700;font-size:13px;}
+.fund-bar-wrap{flex:1;background:#EDE7D6;border-radius:6px;height:20px;position:relative;overflow:hidden;}
+.fund-bar{height:100%;background:var(--moss);border-radius:6px;}
+.fund-amt{font-size:10.5px;color:#3d4c47;white-space:nowrap;}
+
+/* gallery */
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
+.gal-tile{aspect-ratio:1;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff;}
+
+/* president */
+.pres-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:center;}
+.pres-avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--ochre),#e0a94f);
+  display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff;flex:none;}
+.pres-card h4{margin:0 0 2px;font-size:15px;font-family:'Noto Serif Tamil',serif;}
+.pres-card .term{font-size:11.5px;color:var(--moss);font-weight:700;margin-bottom:4px;}
+.pres-card p{margin:0;font-size:12.8px;color:#3d4c47;}
+
+/* villages */
+.village-list{display:flex;flex-direction:column;gap:8px;}
+.village-row{display:flex;justify-content:space-between;align-items:center;background:var(--card);
+  border:1px solid var(--line);border-radius:11px;padding:12px 14px;}
+.village-row .vname{font-size:13.5px;font-weight:600;}
+.village-row .vname small{display:block;font-weight:400;font-size:11px;color:#5a655e;}
+.map-link{font-size:11.5px;font-weight:700;color:#fff;background:var(--teal);padding:7px 11px;border-radius:100px;
+  text-decoration:none;white-space:nowrap;}
+
+/* photo gallery */
+.photo-grid{display:flex;flex-direction:column;gap:14px;}
+.photo-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.photo-card img{width:100%;display:block;}
+.photo-card .cap{padding:10px 13px;font-size:12.5px;color:#3d4c47;}
+
+/* temple/heritage */
+.temple-row{display:flex;justify-content:space-between;align-items:center;background:var(--card);
+  border:1px solid var(--line);border-radius:11px;padding:11px 14px;margin-bottom:8px;}
+.temple-row .tname{font-size:13px;font-weight:600;line-height:1.4;}
+.temple-row .tname small{display:block;font-weight:400;font-size:10.5px;color:#5a655e;}
+.heritage-note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font-size:12.8px;color:#3d4c47;margin-top:12px;}
+.heritage-note li{margin-bottom:6px;}
+
+/* history accordion */
+details.hist{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:9px;}
+details.hist summary{cursor:pointer;font-weight:700;font-size:13.5px;list-style:none;display:flex;justify-content:space-between;align-items:center;}
+details.hist summary::-webkit-details-marker{display:none;}
+details.hist summary .chev{color:var(--ochre);transition:transform .2s ease;}
+details.hist[open] summary .chev{transform:rotate(180deg);}
+.hist-body{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.6px;color:#3d4c47;}
+.hist-body ul{margin:0;padding-left:16px;}
+.hist-body li{margin-bottom:6px;}
+.hist-body table{width:100%;border-collapse:collapse;font-size:12px;margin-top:6px;}
+.hist-body td{padding:4px 4px;border-bottom:1px dashed var(--line);}
+.hist-body .src{font-size:10.5px;color:#8a9088;margin-top:8px;}
+
+.palm-stat{background:linear-gradient(135deg,var(--moss),#3e6644);color:#fff;border-radius:14px;padding:18px;text-align:center;margin-bottom:14px;}
+.palm-stat b{display:block;font-family:'Noto Serif Tamil',serif;font-size:28px;}
+.palm-stat span{font-size:12px;opacity:.9;}
+
+/* stat summary strip */
+.summary-strip{display:flex;gap:8px;margin-bottom:16px;}
+.summary-pill{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 10px;text-align:center;}
+.summary-pill b{display:block;font-family:'Noto Serif Tamil',serif;font-size:17px;color:var(--teal);}
+.summary-pill span{font-size:9.5px;color:#5a655e;}
+
+/* tagline banner */
+.tagline-banner{background:var(--teal-dk);color:#fff;text-align:center;padding:20px 20px;}
+.tagline-banner .ta{font-family:'Noto Serif Tamil',serif;font-size:15px;margin-bottom:3px;}
+.tagline-banner .en{font-size:11px;opacity:.75;letter-spacing:.04em;}
+
+/* community cards */
+.community-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:8px;font-size:12.8px;color:#3d4c47;display:flex;gap:10px;}
+.community-card .ic{font-size:18px;flex:none;}
+.g1{background:linear-gradient(135deg,#0F5257,#1a7a80);}
+.g2{background:linear-gradient(135deg,#C68A2E,#e0a94f);}
+.g3{background:linear-gradient(135deg,#4C7A52,#6fa376);}
+.gal-note{font-size:12px;color:#5a655e;margin-top:10px;text-align:center;}
+
+footer{padding:24px 20px 40px;text-align:center;font-size:11.5px;color:#5a655e;border-top:1px solid var(--line);margin-top:10px;}
+footer a{color:var(--teal-dk);font-weight:600;}
+
+
+/* nav tabs */
+nav.gpnav{background:var(--teal-dk);overflow-x:auto;white-space:nowrap;padding:0 14px;-webkit-overflow-scrolling:touch;border-bottom:1px solid rgba(255,255,255,0.12);}
+nav.gpnav .ninner{display:inline-flex;gap:4px;padding:8px 0;}
+nav.gpnav a{display:inline-block;color:rgba(255,255,255,0.78);font-size:12.5px;font-weight:600;text-decoration:none;padding:7px 12px;border-radius:100px;white-space:nowrap;}
+nav.gpnav a.active{background:rgba(255,255,255,0.16);color:#fff;}
+nav.gpnav::-webkit-scrollbar{display:none;}
+
+/* digital partner */
+.partner-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:4px;}
+.partner-card .pname{font-family:'Noto Serif Tamil',serif;font-size:16px;font-weight:700;color:var(--teal-dk);margin-bottom:4px;}
+.partner-card ul{margin:8px 0 12px;padding-left:18px;font-size:12.5px;color:#3d4c47;}
+.partner-card ul li{margin-bottom:3px;}
+
+/* land table */
+.land-table{width:100%;border-collapse:collapse;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.land-table td{padding:10px 12px;border-bottom:1px dashed var(--line);}
+.land-table tr:last-child td{border-bottom:none;}
+.land-table td:first-child{color:#3d4c47;}
+.land-table td:last-child{text-align:right;font-weight:700;color:var(--teal-dk);font-family:'Noto Serif Tamil',serif;}
+.boundary-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;}
+.boundary-tile{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:11px 12px;font-size:12.5px;}
+.boundary-tile b{display:block;font-size:11px;color:var(--moss);font-weight:700;margin-bottom:3px;}
+
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-row">
+    <div>
+      <div style="font-weight:700;font-size:14px;">சங்கன்திரடு ஊராட்சி</div>
+      <div class="crumb">பாப்பாக்குடி ஒன்றியம் · திருநெல்வேலி மாவட்டம்</div>
+    </div>
+    <div class="gp-code">GP: 230683</div>
+  </div>
+</header>
+<nav class="gpnav"><div class="ninner"><a href="index.html">முகப்பு</a><a href="history.html">வரலாறு</a><a href="land.html">நிலம் &amp; எல்லைகள்</a><a class="active" href="development.html">வளர்ச்சி</a><a href="community.html">கல்வி &amp; சமூகம்</a><a href="gallery.html">புகைப்படங்கள்</a></div></nav>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">செயல்திறன் மதிப்பீடு</div>
+    <h2 style="font-size:19px;">பஞ்சாயத்து மேம்பாட்டுக் குறியீடு (PDI) 2023-24</h2>
+    <div class="pai-card">
+      <div class="pai-score" style="justify-content:center;">
+        <div class="pai-circle"><div class="inner"><b>65.19</b><span>GRADE B</span></div></div>
+      </div>
+      <div class="theme-grid">
+        <div class="theme-tile"><div class="sc">73.29</div><span class="grade grade-B">B</span><div class="name">வறுமையற்ற வாழ்வாதாரம்</div></div>
+        <div class="theme-tile"><div class="sc">72.55</div><span class="grade grade-B">B</span><div class="name">ஆரோக்கியமான ஊராட்சி</div></div>
+        <div class="theme-tile"><div class="sc">78.67</div><span class="grade grade-A">A</span><div class="name">குழந்தை நல ஊராட்சி</div></div>
+        <div class="theme-tile"><div class="sc">62.72</div><span class="grade grade-B">B</span><div class="name">தண்ணீர் வளம்</div></div>
+        <div class="theme-tile"><div class="sc">57.88</div><span class="grade grade-C">C</span><div class="name">சுத்தமான &amp; பசுமை</div></div>
+        <div class="theme-tile"><div class="sc">83.33</div><span class="grade grade-A">A</span><div class="name">உள்கட்டமைப்பு</div></div>
+        <div class="theme-tile"><div class="sc">63.47</div><span class="grade grade-B">B</span><div class="name">சமூக நீதி</div></div>
+        <div class="theme-tile"><div class="sc">61.96</div><span class="grade grade-B">B</span><div class="name">நல்லாட்சி</div></div>
+        <div class="theme-tile"><div class="sc">42.75</div><span class="grade grade-C">C</span><div class="name">பெண்கள் நல ஊராட்சி</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#EFE9D8;">
+  <div class="wrap">
+    <div class="kicker">வசதிகள்</div>
+    <h2 style="font-size:19px;">அடிப்படை வசதிகள் &amp; உள்கட்டமைப்பு</h2>
+    <div class="fac-grid">
+      <div class="fac-card">
+        <h4>🏫 கல்வி</h4>
+        <ul>
+          <li>அங்கன்வாடி மையங்கள் <b>2</b></li>
+          <li>தொடக்கப் பள்ளிகள் <b>1</b></li>
+          <li>மேல்நிலைப் பள்ளிகள் <b>0</b></li>
+        </ul>
+      </div>
+      <div class="fac-card">
+        <h4>🏥 சுகாதாரம்</h4>
+        <ul>
+          <li>சுகாதார நிலையம் <b>0</b></li>
+          <li>துணை மையங்கள் <b>0</b></li>
+          <li>மருந்தகங்கள் <b>0</b></li>
+        </ul>
+      </div>
+      <div class="fac-card">
+        <h4>🏐 விளையாட்டு</h4>
+        <ul>
+          <li>வாலிபால் மைதானம் <b>1</b></li>
+          <li>கால்பந்து மைதானம் <b>0</b></li>
+          <li>பேட்மிண்டன் <b>0</b></li>
+        </ul>
+      </div>
+      <div class="fac-card">
+        <h4>💧 உள்கட்டமைப்பு</h4>
+        <ul>
+          <li>குடிநீர் ஆதாரங்கள் <b>5</b></li>
+          <li>நூலகம் <b>1</b></li>
+          <li>கழிவு மேலாண்மை <b>1</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">நடைபெற்ற பணிகள்</div>
+    <h2 style="font-size:19px;">ஊராட்சி வளர்ச்சிப் பணிகள்</h2>
+    <div class="work-grid">
+      <div class="work-tile"><b>20</b><span>குடிநீர் குழாய் இணைப்பு</span></div>
+      <div class="work-tile"><b>6</b><span>வடிகால் (Channel)</span></div>
+      <div class="work-tile"><b>5</b><span>வடிகால்</span></div>
+      <div class="work-tile"><b>5</b><span>பஞ்சாயத்து கட்டிடம்</span></div>
+      <div class="work-tile"><b>4</b><span>சுகாதார வளாகம் (CSC)</span></div>
+      <div class="work-tile"><b>3</b><span>குப்பை உரக் குழி</span></div>
+      <div class="work-tile"><b>2</b><span>சாக்பிட்</span></div>
+      <div class="work-tile"><b>2</b><span>தெரு விளக்கு</span></div>
+      <div class="work-tile"><b>1</b><span>அங்கன்வாடி</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#EFE9D8;">
+  <div class="wrap">
+    <div class="kicker">நிதி ஒதுக்கீடு</div>
+    <h2 style="font-size:19px;">திட்ட நிதி — வருடம் வாரியாக (₹ லட்சத்தில்)</h2>
+    <div class="fund-row"><div class="fund-year">2026</div><div class="fund-bar-wrap"><div class="fund-bar" style="width:0%"></div></div><div class="fund-amt">₹7.2L expected</div></div>
+    <div class="fund-row"><div class="fund-year">2025</div><div class="fund-bar-wrap"><div class="fund-bar" style="width:11%"></div></div><div class="fund-amt">₹2.4L spent</div></div>
+    <div class="fund-row"><div class="fund-year">2024</div><div class="fund-bar-wrap"><div class="fund-bar" style="width:12%"></div></div><div class="fund-amt">₹2.4L spent</div></div>
+    <div class="fund-row"><div class="fund-year">2023</div><div class="fund-bar-wrap"><div class="fund-bar" style="width:9%"></div></div><div class="fund-amt">₹1.6L spent</div></div>
+    <div class="fund-row"><div class="fund-year">2022</div><div class="fund-bar-wrap"><div class="fund-bar" style="width:5%"></div></div><div class="fund-amt">₹1.4L spent</div></div>
+    <div class="fund-row"><div class="fund-year">2021</div><div class="fund-bar-wrap"><div class="fund-bar" style="width:9%"></div></div><div class="fund-amt">₹2.4L spent</div></div>
+    <p class="sub" style="margin-top:14px;">2025-26ல் ₹22.01 லட்சம் நிதி பெறப்பட்டு, தொடர்ந்து பணிகள் நடைபெற்று வருகின்றன.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">பணிகள் சுருக்கம்</div>
+    <h2 style="font-size:19px;">2015 முதல் நிறைவேற்றப்பட்ட பணிகள்</h2>
+    <div class="summary-strip">
+      <div class="summary-pill"><b>54</b><span>பதிவு செய்யப்பட்ட பணிகள்</span></div>
+      <div class="summary-pill"><b>₹61.1L</b><span>மொத்த மதிப்பீடு</span></div>
+      <div class="summary-pill"><b>77%</b><span>நிதி பயன்பாடு</span></div>
+    </div>
+    <p class="sub" style="margin-bottom:8px;">சமீபத்திய முக்கியப் பணிகள் (2024-25):</p>
+    <div class="fac-card" style="margin-bottom:0;">
+      <ul>
+        <li>பஞ்சாயத்து கட்டிட புனரமைப்பு <b>₹33,460</b></li>
+        <li>2 கிராமங்களுக்கு குடிநீர் விநியோகம் <b>₹2,50,734</b></li>
+        <li>3 சுகாதார வளாகங்கள் (CSC) கட்டுமானம் <b>₹1,14,364</b></li>
+        <li>3 குளங்களுக்கு வேலி அமைப்பு <b>₹54,511</b></li>
+        <li>குப்பை உரம் தயாரிப்பு பொருட்கள் <b>₹25,094</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>Data source: <a href="https://meripanchayat.gov.in" target="_blank">Meri Panchayat</a> — Ministry of Panchayati Raj, Government of India</div>
+  <div style="margin-top:4px;">GP Code: 230683 · Block: Pappakudi [6701] · District: Tirunelveli [546]</div>
+  <div style="margin-top:8px;">Digital Partner: <a href="https://haptech-black.vercel.app" target="_blank">Hap Tech</a></div>
+  <div id="visitCounter" style="margin-top:10px;font-size:12px;opacity:.85;">👁️ பார்வைகள்: <span id="visitCount">—</span></div>
+</footer>
+
+<script>
+(async function () {
+  const el = document.getElementById('visitCount');
+  try {
+    if (!window.claude || !window.claude.use) { el.textContent = '—'; return; }
+    const db = await window.claude.use('db');
+    if (!db) { el.textContent = '—'; return; }
+    const doc = db.doc('stats/visits');
+    let snap = await doc.get();
+    let count = (snap && snap.data && typeof snap.data.count === 'number') ? snap.data.count : 0;
+    count += 1;
+    await doc.set({ count: count });
+    el.textContent = count.toLocaleString('ta-IN');
+    doc.onSnapshot(function (s) {
+      if (s && s.data && typeof s.data.count === 'number') {
+        el.textContent = s.data.count.toLocaleString('ta-IN');
+      }
+    });
+  } catch (e) {
+    el.textContent = '—';
+  }
+})();
+</script>
+
+</body>
+</html>
